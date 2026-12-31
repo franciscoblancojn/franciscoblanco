@@ -1,6 +1,6 @@
 # Portafolio - Francisco Blanco
 
-Sitio web de portafolio personal construido con [Astro](https://astro.build/). Genera HTML estático puro sin JavaScript.
+Sitio web de portafolio personal construido con [Astro](https://astro.build/). Genera HTML estático; el único JS es un script mínimo inline para el tema claro/oscuro.
 
 ## Requisitos
 
@@ -54,6 +54,12 @@ src/
 └── utils/
     └── sanitizeVTName.ts           Utilidad para View Transitions
 ```
+
+## Temas
+
+- Tokens en `src/styles/scss/colors.scss`. Oscuro = paleta de FRAP (`frap/src/index.css`); claro = variante derivada de esa paleta (FRAP no tiene tema claro).
+- Botón de tema en el banner: guarda la elección en `localStorage` (`theme`); sin elección sigue el sistema.
+- **Impresión/PDF siempre en tema claro**: los tokens oscuros solo aplican en `@media screen`.
 
 ## Deploy en Vercel
 

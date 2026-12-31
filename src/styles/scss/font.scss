@@ -1,9 +1,14 @@
 body,html{
-    font-family: 'Ubuntu', sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     font-size: 16px;
-    color: var(--color-5);
+    line-height: 1.6;
+    color: var(--fg-2);
+    -webkit-font-smoothing: antialiased;
 
     @media (max-width:575px) {
         font-size: 14px;
     }
+}
+h1,h2,h3,h4,h5,h6{
+    color: var(--fg);
 }

@@ -1,3 +1,10 @@
 body{
-    // overflow: hidden;
+    background: var(--bg);
+    transition: background-color .25s ease, color .25s ease;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+::selection{
+    background: var(--accent-soft);
+    color: var(--fg);
 }

@@ -1,7 +1,26 @@
 .textList {
-  color: var(--color-5);
-  margin-bottom: 35px;
+  color: var(--fg-2);
+  margin-bottom: 24px;
   position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.2s, transform 0.2s;
+  &:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, var(--line));
+  }
+  @media (max-width: 766px) {
+    padding: 18px;
+  }
+  @media print {
+    background: none;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    border-radius: 0;
+  }
   .has{
     
     position: absolute;
@@ -14,10 +33,15 @@
     }
   }
   strong {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--fg);
   }
   .date {
     font-size: 0.8rem;
+    color: var(--fg-3);
+    font-weight: 500;
+    margin-top: 2px;
   }
   ul {
     margin-top: 10px;
@@ -27,10 +51,13 @@
   }
   li {
     font-size: 0.92rem;
-    color: var(--color-1);
+    color: var(--fg-2);
     margin-bottom: 0.5rem;
+    &::marker {
+      color: var(--accent);
+    }
     span {
-      color: var(--color-5);
+      color: var(--fg-2);
     }
   }
   &-title {

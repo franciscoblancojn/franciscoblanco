@@ -1,14 +1,26 @@
 .title{
-    color: var(--color-1);
-    font-size: 1.5rem;
+    color: var(--fg);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
     padding-top: 20px;
-    padding-bottom: 15px;
+    padding-bottom: 18px;
     text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    &::after{
+        content: "";
+        flex: 1;
+        height: 1px;
+        margin-left: 16px;
+        background: var(--line);
+    }
     @media (max-width:766px) {
-        font-size: 1.2rem;
-        padding-bottom: 5px;
+        font-size: 0.85rem;
+        padding-bottom: 10px;
     }
     i{
+        color: var(--accent);
         @media (max-width:766px) {
             margin-right: 5px !important;
         }

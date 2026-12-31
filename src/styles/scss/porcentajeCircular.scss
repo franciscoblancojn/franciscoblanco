@@ -1,7 +1,7 @@
 .porcentajeCircular{
     width: 150px;
     max-width: 100%;
-    --color:var(--color-3);
+    --color:var(--bg);
     position: relative;
     @media (max-width:575px) {
         max-width: 50%;
@@ -32,9 +32,9 @@
                 margin: auto;
                 width: 80%;
                 height: 80%;
-                border: 7px solid var(--color-1);
-                border-bottom-color: var(--color-4);
-                border-left-color: var(--color-4);
+                border: 7px solid var(--accent);
+                border-bottom-color: var(--surface-2);
+                border-left-color: var(--surface-2);
                 border-radius: 100%;
                 transform: rotateZ(135deg);
                 animation-name: upPorcentaje;
@@ -62,10 +62,12 @@
         align-items: center;
         justify-content: center;
         text-align: center;
-        color: var(--color-1);
-        font-size: 1rem;
+        color: var(--fg-2);
+        font-size: .9rem;
         span{
-            font-size: 2em;
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--fg);
         }
     }
 

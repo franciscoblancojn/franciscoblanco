@@ -2,7 +2,7 @@
 
 # Portafolio · Francisco Blanco
 
-Sitio estático de portafolio personal. Astro 5 + TypeScript estricto + SCSS. HTML puro, sin JS en cliente. Deploy en Vercel (`dist/`).
+Sitio estático de portafolio personal. Astro 5 + TypeScript estricto + SCSS. HTML estático; único JS de cliente: script inline mínimo del tema claro/oscuro. Deploy en Vercel (`dist/`).
 
 ## Reglas de oro
 1. **NUNCA hagas `git commit` ni `git push` por tu cuenta.** Deja los cambios en el árbol de trabajo y avisa. Solo se hace si Francisco lo pide en ese turno; un hook (`.claude/hooks/no-auto-git.sh`) pide confirmación cada vez. Tampoco `git add -A` ni `gh pr merge/close`.
@@ -23,6 +23,12 @@ Sitio estático de portafolio personal. Astro 5 + TypeScript estricto + SCSS. HT
 - `src/styles/scss/`: parciales SCSS importados desde `global.scss`. `global.css` es generado.
 - `src/utils/sanitizeVTName.ts`: nombres para View Transitions.
 - `dist/` está versionado: el build puede cambiarlo; no lo edites a mano.
+
+## Estilos y temas
+- Colores solo vía tokens de `src/styles/scss/colors.scss` (`var(--bg)`, `--surface`, `--fg`, `--accent`…). Prohibido hardcodear colores en componentes.
+- Tema oscuro = paleta FRAP (solo `@media screen`); claro = base y el único que se imprime. Todo cambio visual se prueba en claro, oscuro e impresión.
+- SVG con colores de marca usan clases `logo-*` (definidas en `colors.scss`), no `fill` fijo.
+- `src/styles/global.css` es un residuo generado y no se importa: no lo uses.
 
 ## Convenciones
 - Commits (cuando Francisco los pida): español, `Feat:/Fix:/Docs:/Chore:`, explica el porqué, staging explícito por archivo.

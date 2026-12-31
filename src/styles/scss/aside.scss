@@ -1,6 +1,6 @@
 .aside{
     @media (min-width:1240px) {
-        border-left: 2px solid var(--color-4);
+        border-left: 1px solid var(--line);
     }
     @media print {
         border-left:0px;

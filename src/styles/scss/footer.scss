@@ -1,12 +1,17 @@
 footer{
-    background-color: var(--color-1);
-    color: var(--color-3);
-    padding-top: 10px;
-    padding-bottom: 10px;
+    background-color: var(--surface);
+    color: var(--fg-2);
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+    padding-top: 14px;
+    padding-bottom: 14px;
     position: sticky;
     bottom: 0;
     .rs{
         margin-bottom: 0;
+        a:hover{
+            color: var(--accent);
+        }
     }
     @media (max-width:767px) {
         padding-top: 15px;
