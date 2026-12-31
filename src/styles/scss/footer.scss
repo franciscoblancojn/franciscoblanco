@@ -1,7 +1,7 @@
 footer{
-    background-color: var(--surface);
-    color: var(--fg-2);
-    border-top: 1px solid var(--line);
+    background-color: var(--banner-bg);
+    color: var(--banner-fg-2);
+    border-top: 1px solid var(--banner-line);
     font-size: 0.9rem;
     padding-top: 14px;
     padding-bottom: 14px;
@@ -10,7 +10,10 @@ footer{
     .rs{
         margin-bottom: 0;
         a:hover{
-            color: var(--accent);
+            color: var(--banner-fg);
+        }
+        i{
+            color: var(--banner-accent);
         }
     }
     @media (max-width:767px) {

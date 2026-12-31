@@ -9,14 +9,17 @@
         margin-top: 10px;
         background: var(--line);
     }
+    a{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
     i{
         color: var(--accent);
-        width: 1.2em;
+        flex: 0 0 1.25em;
+        width: 1.25em;
+        margin-right: 0 !important;
+        line-height: 1;
         text-align: center;
-    }
-    &.email{
-        a{
-            display: flex;
-        }
     }
 }
